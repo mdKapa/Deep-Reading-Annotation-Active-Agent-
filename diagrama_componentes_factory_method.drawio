@@ -1,0 +1,314 @@
+<mxfile host="app.diagrams.net" modified="2026-11-23T12:00:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="ATP04-FactoryMethod-ComponentDiagram" name="Diagrama de Componentes — Factory Method (ATP 04)">
+    <mxGraphModel dx="1450" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- TÍTULO DO DIAGRAMA -->
+        <mxCell id="TitleBox" value="&lt;b style=&quot;font-size:15px;&quot;&gt;ATP 04 — Diagrama de Componentes UML 2: Padrão de Criação Factory Method&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;Activity Provider: Deep Reading &amp;amp; Annotation (Active Agent) — Alberto Carlos Pereira (a2501417)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1520" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- FRONTEIRA DO SUBSISTEMA: GESTOR DE CONTEÚDOS + FÁBRICA DE EXTRATORES -->
+        <mxCell id="SubSystemBoundary" value="&amp;laquo;subsystem&amp;raquo;&lt;br&gt;&lt;b style=&quot;font-size:14px;&quot;&gt;Subsistema de Preparação e Extração de Conteúdos (Padrão Factory Method — GoF, 1995, p. 107)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fffaf0;strokeColor=#d79b00;strokeWidth=2;verticalAlign=top;align=center;spacingTop=8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="90" width="1230" height="720" as="geometry" />
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- CLIENTES / COMPONENTES ADJACENTES (FORA DO FOCO INTERNO)   -->
+        <!-- ========================================================== -->
+        <mxCell id="C_GestorSessoes" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&lt;b&gt;Gestor de Instâncias e&lt;br&gt;Sessões&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px;&quot;&gt;(Invoca durante GET /deploy-atividade)&lt;/i&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="C_GestorSessoes_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#e6e6e6;strokeColor=#666666;" vertex="1" parent="C_GestorSessoes">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_GS_Out" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="243" y="223" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <mxCell id="C_FonteRemota" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&lt;b&gt;Fonte Documental&lt;br&gt;Externa (HTTP/URL)&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px;&quot;&gt;(HTML, PDF ou Texto Simples)&lt;/i&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="C_FonteRemota_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#e6e6e6;strokeColor=#666666;" vertex="1" parent="C_FonteRemota">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_FR_In" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="243" y="443" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <mxCell id="C_Repositorio" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&lt;b&gt;Repositório de Dados&lt;br&gt;(SQLite / Memória)&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px;&quot;&gt;(Guarda DocumentoSegmentado)&lt;/i&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="620" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="C_Repositorio_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#e6e6e6;strokeColor=#666666;" vertex="1" parent="C_Repositorio">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_Rep_In" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="243" y="663" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- 1. CLIENTE DO PADRÃO: GESTOR DE CONTEÚDOS                  -->
+        <!-- ========================================================== -->
+        <mxCell id="C_GestorConteudos" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;Client&amp;raquo;&lt;br&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Gestor de Conteúdos&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;+ preparar_documento(activity_id, url, hot_phrases)&lt;br&gt;- _descarregar_recurso(url)&lt;br&gt;- _segmentar_e_mapear_hot_phrases()&lt;/div&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="160" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="C_GestorConteudos_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#b1ddf0;strokeColor=#6c8ebf;" vertex="1" parent="C_GestorConteudos">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Portas do Gestor de Conteúdos -->
+        <mxCell id="P_GC_In" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="413" y="223" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="P_GC_CreatorReq" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="703" y="195" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="P_GC_ProductReq" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="558" y="303" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="P_GC_HttpReq" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="413" y="275" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="P_GC_RepoReq" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="460" y="303" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- 2. CREATOR & PARAMETRIZED FACTORY: FABRICA / CRIADOR       -->
+        <!-- ========================================================== -->
+        <mxCell id="C_FabricaCreator" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;Creator / Parameterized Factory&amp;raquo;&lt;br&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;FabricaExtratores &amp;amp; CriadorExtrator&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;+ obter_criador(url, mime_type): CriadorExtrator&lt;br&gt;+ &lt;i&gt;criar_extrator(): IExtratorTexto&lt;/i&gt; [Factory Method]&lt;br&gt;+ extrair_paragrafos(conteudo_bruto): List[str]&lt;/div&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="860" y="140" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="C_FabricaCreator_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#b9e0a5;strokeColor=#82b366;" vertex="1" parent="C_FabricaCreator">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_FC_In" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="853" y="195" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <!-- CONCRETE CREATORS -->
+        <mxCell id="C_CriadorHTML" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;ConcreteCreator&amp;raquo;&lt;br&gt;&lt;b&gt;CriadorExtratorHTML&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;+ criar_extrator(): ExtratorHTML&lt;/span&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="830" y="360" width="215" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="C_CriadorHTML_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#b9e0a5;strokeColor=#82b366;" vertex="1" parent="C_CriadorHTML">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="C_CriadorPDF" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;ConcreteCreator&amp;raquo;&lt;br&gt;&lt;b&gt;CriadorExtratorPDF&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;+ criar_extrator(): ExtratorPDF&lt;/span&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="360" width="215" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="C_CriadorPDF_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#b9e0a5;strokeColor=#82b366;" vertex="1" parent="C_CriadorPDF">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="C_CriadorTXT" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;ConcreteCreator&amp;raquo;&lt;br&gt;&lt;b&gt;CriadorExtratorTextoSimples&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;+ criar_extrator(): ExtratorTextoSimples&lt;/span&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="360" width="225" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="C_CriadorTXT_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#b9e0a5;strokeColor=#82b366;" vertex="1" parent="C_CriadorTXT">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- 3. CONCRETE PRODUCTS (IMPLEMENTAM IExtratorTexto)          -->
+        <!-- ========================================================== -->
+        <mxCell id="C_ExtratorHTML" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;ConcreteProduct&amp;raquo;&lt;br&gt;&lt;b&gt;ExtratorHTML&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;+ extrair(conteudo_bruto)&lt;br&gt;+ formato_suportado(): 'text/html'&lt;/span&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="830" y="560" width="215" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="C_ExtratorHTML_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#d0cee2;strokeColor=#9673a6;" vertex="1" parent="C_ExtratorHTML">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_EHTML_Prov" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="823" y="605" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <mxCell id="C_ExtratorPDF" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;ConcreteProduct&amp;raquo;&lt;br&gt;&lt;b&gt;ExtratorPDF&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;+ extrair(conteudo_bruto)&lt;br&gt;+ formato_suportado(): 'application/pdf'&lt;/span&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="560" width="215" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="C_ExtratorPDF_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#d0cee2;strokeColor=#9673a6;" vertex="1" parent="C_ExtratorPDF">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_EPDF_Prov" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="658" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <mxCell id="C_ExtratorTXT" value="&amp;laquo;component&amp;raquo;&lt;br&gt;&amp;laquo;ConcreteProduct&amp;raquo;&lt;br&gt;&lt;b&gt;ExtratorTextoSimples&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;+ extrair(conteudo_bruto)&lt;br&gt;+ formato_suportado(): 'text/plain'&lt;/span&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="560" width="225" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="C_ExtratorTXT_Icon" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#d0cee2;strokeColor=#9673a6;" vertex="1" parent="C_ExtratorTXT">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P_ETXT_Prov" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1415" y="658" width="14" height="14" as="geometry" />
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- INTERFACES BALL & SOCKET (ASSEMBLY CONNECTORS UML 2)       -->
+        <!-- ========================================================== -->
+
+        <!-- 1. IPreparacaoConteudo (Gestor de Sessões -> Gestor de Conteúdos) -->
+        <mxCell id="IF_PrepConteudo" value="&lt;b&gt;IPreparacaoConteudo&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;preparar_documento()&lt;/span&gt;" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;align=center;verticalAlign=bottom;direction=west;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="320" y="218" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="E_GS_IF" style="endArrow=none;html=1;strokeWidth=1.5;strokeColor=#333333;" edge="1" parent="1" source="P_GS_Out" target="IF_PrepConteudo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IF_GC" style="endArrow=none;html=1;strokeWidth=1.5;strokeColor=#333333;" edge="1" parent="1" source="IF_PrepConteudo" target="P_GC_In">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 2. ICriadorExtrator (Gestor de Conteúdos -> FabricaExtratores/CriadorExtrator) -->
+        <mxCell id="IF_CriadorExtrator" value="&lt;b&gt;ICriadorExtrator&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;obter_criador() / criar_extrator()&lt;/span&gt;" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;align=center;verticalAlign=bottom;direction=west;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="773" y="190" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="E_GC_IFCriador" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1" source="P_GC_CreatorReq" target="IF_CriadorExtrator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IFCriador_FC" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1" source="IF_CriadorExtrator" target="P_FC_In">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 3. IExtratorTexto (Product Interface entre Gestor de Conteúdos e ConcreteProducts) -->
+        <mxCell id="IF_ExtratorTexto" value="&amp;laquo;Product Interface&amp;raquo;&lt;br&gt;&lt;b style=&quot;font-size:12px;&quot;&gt;IExtratorTexto&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;+ extrair(conteudo_bruto): List[str]&lt;br&gt;+ formato_suportado(): str&lt;/span&gt;" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=top;labelBackgroundColor=#fffaf0;align=center;verticalAlign=bottom;direction=west;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="640" y="600" width="28" height="28" as="geometry" />
+        </mxCell>
+        <!-- Required: Gestor de Conteúdos -> Socket de IExtratorTexto -->
+        <mxCell id="E_GC_IFProduct" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;strokeColor=#9673a6;" edge="1" parent="1" source="P_GC_ProductReq" target="IF_ExtratorTexto">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="565" y="614" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- Provided: ConcreteProducts -> Ball de IExtratorTexto -->
+        <mxCell id="E_EHTML_IFProduct" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;strokeColor=#9673a6;" edge="1" parent="1" source="IF_ExtratorTexto" target="P_EHTML_Prov">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_EPDF_IFProduct" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.5;strokeColor=#9673a6;" edge="1" parent="1" source="IF_ExtratorTexto" target="P_EPDF_Prov">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="614" />
+              <mxPoint x="740" y="720" />
+              <mxPoint x="1177" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E_ETXT_IFProduct" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.5;strokeColor=#9673a6;" edge="1" parent="1" source="IF_ExtratorTexto" target="P_ETXT_Prov">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="614" />
+              <mxPoint x="740" y="720" />
+              <mxPoint x="1422" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 4. IRecursoHTTP (Gestor de Conteúdos -> Fonte Documental Externa) -->
+        <mxCell id="IF_Http" value="&lt;b&gt;IRecursoHTTP&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;GET documento&lt;/span&gt;" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;align=center;verticalAlign=bottom;direction=east;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="320" y="438" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="E_GC_IFHttp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;strokeColor=#666666;" edge="1" parent="1" source="P_GC_HttpReq" target="IF_Http">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="282" />
+              <mxPoint x="375" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E_IFHttp_FR" style="endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" edge="1" parent="1" source="IF_Http" target="P_FR_In">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 5. IRepositorioConteudo (Gestor de Conteúdos -> Repositório de Dados) -->
+        <mxCell id="IF_Repo" value="&lt;b&gt;IRepositorioConteudo&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;guardar_documento()&lt;/span&gt;" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;align=center;verticalAlign=bottom;direction=east;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="320" y="658" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="E_GC_IFRepo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;strokeColor=#666666;" edge="1" parent="1" source="P_GC_RepoReq" target="IF_Repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="467" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E_IFRepo_Rep" style="endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" edge="1" parent="1" source="IF_Repo" target="P_Rep_In">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- RELAÇÕES INTERNAS DO FACTORY METHOD (GENERALIZAÇÃO E CREATE)-->
+        <!-- ========================================================== -->
+
+        <!-- Generalização: ConcreteCreators -> CriadorExtrator -->
+        <mxCell id="G_HTML_Creator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=10;strokeWidth=1.5;strokeColor=#82b366;" edge="1" parent="1" source="C_CriadorHTML" target="C_FabricaCreator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="938" y="325" />
+              <mxPoint x="1025" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G_PDF_Creator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=10;strokeWidth=1.5;strokeColor=#82b366;" edge="1" parent="1" source="C_CriadorPDF" target="C_FabricaCreator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1178" y="325" />
+              <mxPoint x="1025" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G_TXT_Creator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=10;strokeWidth=1.5;strokeColor=#82b366;" edge="1" parent="1" source="C_CriadorTXT" target="C_FabricaCreator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1422" y="325" />
+              <mxPoint x="1025" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Dependências <<instantiate>>: ConcreteCreators -> ConcreteProducts -->
+        <mxCell id="Create_HTML" value="&amp;laquo;instantiate&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#9673a6;labelBackgroundColor=#fffaf0;" edge="1" parent="1" source="C_CriadorHTML" target="C_ExtratorHTML">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Create_PDF" value="&amp;laquo;instantiate&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#9673a6;labelBackgroundColor=#fffaf0;" edge="1" parent="1" source="C_CriadorPDF" target="C_ExtratorPDF">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Create_TXT" value="&amp;laquo;instantiate&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#9673a6;labelBackgroundColor=#fffaf0;" edge="1" parent="1" source="C_CriadorTXT" target="C_ExtratorTXT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ========================================================== -->
+        <!-- NOTA TÉCNICA E LEGENDA UML 2                               -->
+        <!-- ========================================================== -->
+        <mxCell id="NoteGoF" value="&lt;b&gt;Justificação Arquitetural (Gamma et al., 1995, pp. 18, 107–112):&lt;/b&gt;&lt;br&gt;1. &lt;b&gt;Princípio:&lt;/b&gt; &lt;i&gt;&quot;Program to an interface, not an implementation&quot;&lt;/i&gt;. O &lt;b&gt;Gestor de Conteúdos&lt;/b&gt; apenas conhece a interface &lt;b&gt;IExtratorTexto&lt;/b&gt; e o &lt;b&gt;CriadorExtrator&lt;/b&gt;.&lt;br&gt;2. &lt;b&gt;Consequência Positiva (OCP):&lt;/b&gt; Adicionar suporte a novos formatos (ex.: EPUB, Markdown) exige apenas registar um novo &lt;i&gt;ConcreteCreator&lt;/i&gt; e &lt;i&gt;ConcreteProduct&lt;/i&gt;, sem alterar uma única linha do &lt;b&gt;Gestor de Conteúdos&lt;/b&gt;.&lt;br&gt;3. &lt;b&gt;Trade-off:&lt;/b&gt; Introduz uma hierarquia paralela de classes criadoras (&lt;i&gt;CriadorExtrator*&lt;/i&gt;), mitigada pelo método de fábrica parametrizado em &lt;b&gt;FabricaExtratores&lt;/b&gt;." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="830" width="900" height="120" as="geometry" />
+        </mxCell>
+
+        <mxCell id="LegendBox" value="&lt;b&gt;Legenda UML 2 (Papéis no Padrão Factory Method):&lt;/b&gt;&lt;br&gt;🟦 &lt;b&gt;Client:&lt;/b&gt; Gestor de Conteúdos (depende apenas de abstrações)&lt;br&gt;🟩 &lt;b&gt;Creator / ConcreteCreator:&lt;/b&gt; CriadorExtrator e subclasses (encapsulam a decisão e instanciação)&lt;br&gt;🟪 &lt;b&gt;Product / ConcreteProduct:&lt;/b&gt; Interface IExtratorTexto e extratores concretos (HTML, PDF, TXT)&lt;br&gt;⬜ &lt;b&gt;Componentes Adjacentes:&lt;/b&gt; Gestor de Sessões, Fonte HTTP e Repositório SQLite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;spacingLeft=12;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="970" y="830" width="590" height="120" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
