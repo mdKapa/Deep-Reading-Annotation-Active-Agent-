@@ -155,7 +155,7 @@ def obter_pagina_configuracao():
     Pedido 1 da Inven!RA (GET config_url):
     Devolve o bloco HTML de configuração da atividade (sem botão OK/Guardar).
     """
-    return Response(PAGINA_CONFIGURACAO_HTML, mimetype="text/html; charset=utf-8"), 200
+    return Response(PAGINA_CONFIGURACAO_HTML, mimetype="text/html"), 200
 
 
 # =====================================================================
@@ -215,7 +215,7 @@ def deploy_atividade(activity_id=None):
 
     base = request.url_root.rstrip("/")
     deploy_url = f"{base}/atividade/{act_id}"
-    return Response(deploy_url, mimetype="text/plain; charset=utf-8"), 200
+    return Response(deploy_url, mimetype="text/plain"), 200
 
 
 # =====================================================================
@@ -339,7 +339,7 @@ def ver_relatorio_detalhado(activity_id: str, std_id: str):
   <ul>{paragrafos_html}</ul>
 </body>
 </html>"""
-    return Response(html, mimetype="text/html; charset=utf-8"), 200
+    return Response(html, mimetype="text/html"), 200
 
 
 if __name__ == "__main__":

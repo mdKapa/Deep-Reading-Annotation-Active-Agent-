@@ -1,8 +1,8 @@
 {
   "name": "Deep Reading & Annotation (Leitura e Investigação)",
-  "config_url": "https://<SEU-SERVICO>.onrender.com/configuracao-atividade",
-  "json_params_url": "https://<SEU-SERVICO>.onrender.com/json-params-atividade",
-  "user_url": "https://<SEU-SERVICO>.onrender.com/deploy-atividade",
-  "analytics_url": "https://<SEU-SERVICO>.onrender.com/analytics-atividade",
-  "analytics_list_url": "https://<SEU-SERVICO>.onrender.com/lista-analytics-atividade"
+  "config_url": "https://ap-deep-reading-annotation.onrender.com/configuracao-atividade",
+  "json_params_url": "https://ap-deep-reading-annotation.onrender.com/json-params-atividade",
+  "user_url": "https://ap-deep-reading-annotation.onrender.com/deploy-atividade",
+  "analytics_url": "https://ap-deep-reading-annotation.onrender.com/analytics-atividade",
+  "analytics_list_url": "https://ap-deep-reading-annotation.onrender.com/lista-analytics-atividade"
 }
