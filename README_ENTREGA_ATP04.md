@@ -2,7 +2,7 @@
 
 **Autor:** Alberto Carlos Pereira (`a2501417`)  
 **Unidade Curricular:** Arquitetura e Padrões de Software (UAb / UTAD — 2025/2026)  
-**Activity Provider:** *Deep Reading & Annotation (Active Agent)*  
+**Activity Provider:** *Deep Reading & Annotation*  
 **URL Público (Render):** https://ap-deep-reading-annotation.onrender.com/  
 
 ---

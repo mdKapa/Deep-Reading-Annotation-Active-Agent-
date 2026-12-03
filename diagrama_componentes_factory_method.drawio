@@ -6,7 +6,7 @@
         <mxCell id="1" parent="0" />
 
         <!-- TÍTULO DO DIAGRAMA -->
-        <mxCell id="TitleBox" value="&lt;b style=&quot;font-size:15px;&quot;&gt;ATP 04 — Diagrama de Componentes UML 2 Atualizado: Padrão de Criação Factory Method&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;Activity Provider: Deep Reading &amp;amp; Annotation (Active Agent) — Alberto Carlos Pereira (a2501417)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
+        <mxCell id="TitleBox" value="&lt;b style=&quot;font-size:15px;&quot;&gt;ATP 04 — Diagrama de Componentes UML 2 Atualizado: Padrão de Criação Factory Method&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;Activity Provider: Deep Reading &amp;amp; Annotation — Alberto Carlos Pereira (a2501417)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;strokeWidth=1.5;" vertex="1" parent="1">
           <mxGeometry x="40" y="20" width="1640" height="55" as="geometry" />
         </mxCell>
 

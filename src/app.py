@@ -1,5 +1,5 @@
 """
-Activity Provider: Deep Reading & Annotation (Active Agent)
+Activity Provider: Deep Reading & Annotation
 Autor: Alberto Carlos Pereira (a2501417)
 Unidade Curricular: Arquitetura e Padrões de Software (UAb / UTAD)
 
